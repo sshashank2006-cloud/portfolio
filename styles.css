@@ -1,0 +1,120 @@
+body, h1, h2, p, ul, li {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    background-color: rgb(232, 232, 232);
+    
+}
+header{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding:2rem;
+    display:flex;
+    justify-content: space-between;
+}
+.photo img{
+    max-width:200px;
+    height:7.5rem;
+    border-style:solid ;
+
+    border-color: rgb(0, 0, 0);
+    
+}
+.tappin li{
+    list-style-type: square;
+    padding: 0.5rem;
+}
+.bro{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:1rem;
+    color: rgb(0, 0, 0);
+    border-style: solid;
+    border-color: rgb(255, 220, 220);
+    font-size: larger;
+    font-style: italic;
+}
+.bro li{
+    list-style-type: square;
+}
+footer{
+    text-align: center;
+    padding: 2rem;
+    color: white;
+    background-color: black;
+}
+.social-links a{
+    color: white;
+    text-decoration:none;
+    margin:0 10px;
+}
+header .name{
+    text-align: center;
+}
+.photop{
+    border-style: solid;
+    border-color: rgb(255, 248, 248);
+    font-size: large;
+}
+.name li{
+    margin: 0 1rem;
+    position: relative;
+}
+.parentclass{
+    position: relative;
+    display: inline-block;
+}
+.childclass{
+    position: absolute;
+    display: none;
+    list-style-type: none;
+    background-color: rgb(0, 0, 0);
+}
+.parentclass:hover .childclass{
+    display: block;
+}
+.parentclass a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.parentclass a:hover{
+    color: rgb(41, 4, 248);
+
+}
+.social-links a:hover{
+    color: rgb(18, 5, 255);
+    
+}
+.tappin{
+    font-size: larger;
+    font-style: italic;
+    background-color: rgb(194, 197, 198);
+    
+}
+.photo{
+    background-color: rgb(185, 232, 248);
+}
+h3,h2,caption{
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width=768px){
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    .photo{
+        margin-bottom: 1rem;
+    }
+    .contact{
+        flex-direction: column;
+    }
+    
+} 
+    
